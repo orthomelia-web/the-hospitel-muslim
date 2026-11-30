@@ -299,4 +299,46 @@
     <xhtml:link rel="alternate" hreflang="ms" href="https://thehospitel.jp/guide/where-to-pray-in-tokyo/ms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thehospitel.jp/guide/where-to-pray-in-tokyo/"/>
   </url>
+  <url>
+    <loc>https://thehospitel.jp/kanazawa/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://thehospitel.jp/kanazawa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehospitel.jp/kanazawa/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thehospitel.jp/kanazawa/en/"/>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/bedroom.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 二段ベッドの寝室</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/bath.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 浴槽つきの浴室</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/entrance.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 玄関と駐車スペース</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://thehospitel.jp/kanazawa/en/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://thehospitel.jp/kanazawa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehospitel.jp/kanazawa/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thehospitel.jp/kanazawa/en/"/>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/bedroom.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 二段ベッドの寝室</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/bath.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 浴槽つきの浴室</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thehospitel.jp/kanazawa/img/entrance.jpg</image:loc>
+      <image:title>THE HOSPITEL KANAZAWA 玄関と駐車スペース</image:title>
+    </image:image>
+  </url>
 </urlset>
